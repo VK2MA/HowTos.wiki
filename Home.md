@@ -1,5 +1,5 @@
-Welcome to the the HADARC HowTos wiki!
+Welcome to the HADARC HowTos wiki!
 
 Getting started with Reticulum
 
-[LoRa for APRS]
+
