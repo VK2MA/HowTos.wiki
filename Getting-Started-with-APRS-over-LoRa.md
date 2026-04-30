@@ -68,11 +68,18 @@ Open the Configration web page at [http://192.168.4.1](http://192.168.4.1)
 Apply the following minimum settings:
 
 **Beacons -> 1) -> Callsign:** `VK2xxx-7` (Use your Callsign)
+
 **Station Config Path:** `WIDE1-1,WIDE2-1`
+
 **LoRa -> 1) -> Frequency:** `433775000`
+
 **LoRa -> 1) -> SF:** `12`
+
 **LoRa -> 1) -> CR4:** `5`
+
 **LoRa -> 1) -> BW:** `125000`
+
+Click **Save** and the Tracker will reboot into operational mode
 
 <img src="assets/tracker_config_1.png" alt="" width="700" data-align="left"/>
 
@@ -80,7 +87,7 @@ Apply the following minimum settings:
 
 <img src="assets/tracker_config_3.png" alt="" width="700" data-align="left"/>
 
-Click **Save** and the Tracker will reboot into operational mode
+
 
 
 
