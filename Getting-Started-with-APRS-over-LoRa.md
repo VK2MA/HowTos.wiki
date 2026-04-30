@@ -1,0 +1,74 @@
+# Getting Started with APRS over LoRa
+## Visit APRS.FI
+
+To get an idea of the kind of information available via APRS just go the the [aprs.fi](https://aprs.fi) web site.
+
+If you search for VK2RNS-10 in the **Track Callsign** field atb the top right you can see our APRS LoRa iGate at the VK2RNS repeater site.
+
+<img src="assets/aprsfi1.png" alt="" width="800" data-align="left"/>
+
+## Buy Hardware
+
+You can use an number of common microcontroller boards with LoRa transceivers. I have had good success with the [Heltec Wireless Tracker](https://heltec.org/project/wireless-tracker) and the [Heltec Wireless Stick Lite](https://heltec.org/project/wireless-stick-lite-v2/).
+
+There are a number of sellers on Aliexpress just be sure to buy the 433 MHz variant
+
+Here are two examples
+
+[Heltec Wireless Tracker on Aliexpress](https://www.aliexpress.com/item/1005005681504175.html?gps-id=pcFullPieceDiscount&scm=1007.24625.271276.0&scm_id=1007.24625.271276.0&scm-url=1007.24625.271276.0&pvid=7590b876-745c-48d0-9c8a-936fc157a6a9&_t=gps-id%3ApcFullPieceDiscount%2Cscm-url%3A1007.24625.271276.0%2Cpvid%3A7590b876-745c-48d0-9c8a-936fc157a6a9%2Ctpp_buckets%3A668%232846%238108%231977&pdp_ext_f=%7B%22order%22%3A%221202%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2214625%22%2C%22fromPage%22%3A%22recommend%22%7D&pdp_npi=6%40dis%21AUD%2150.13%2135.59%21%21%2135.41%2125.14%21%402103110517774387348766701e5ea4%2112000049102156992%21rec%21AU%216226148088%21XZ%211%210%21n_tag%3A-29919%3Bd%3Adb03186a%3Bm03_new_user%3A-29895&spm=a2g0o.store_pc_home.fullPieceDiscountPromo_2014046725751.1005005681504175) (Buy the 433 MHz Glue variant)
+
+<img src="assets/WT433.png" alt="" width="500" data-align="left"/>
+
+[Heltec Wireless Stick Lite on Aliexpress](https://www.aliexpress.com/item/1005005443311259.html?gps-id=pcFullPieceDiscount&scm=1007.24625.271276.0&scm_id=1007.24625.271276.0&scm-url=1007.24625.271276.0&pvid=9d872304-e153-4c28-9ddc-2639443f41bc&_t=gps-id%3ApcFullPieceDiscount%2Cscm-url%3A1007.24625.271276.0%2Cpvid%3A9d872304-e153-4c28-9ddc-2639443f41bc%2Ctpp_buckets%3A668%232846%238108%231977&pdp_ext_f=%7B%22order%22%3A%22315%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2214625%22%2C%22fromPage%22%3A%22recommend%22%7D&pdp_npi=6%40dis%21AUD%2135.20%2124.99%21%21%2124.86%2117.65%21%402103110517774388498458892e5ea4%2112000044838334612%21rec%21AU%216226148088%21XZ%211%210%21n_tag%3A-29919%3Bd%3Adb03186a%3Bm03_new_user%3A-29895&spm=a2g0o.store_pc_home.fullPieceDiscountPromo_2014046725751.1005005443311259) (Buy the 433 MHz Glue variant)
+
+<img src="assets/WSL433.png" alt="" width="500" data-align="left"/>
+
+## Set up LoRa APRS Tracker
+
+## Flash the Software
+
+We are using the APRS LoRa software from CA2RXU
+
+The Heltec Wireless Trackere is the preferred device for a tracker unless you just want to use the tracker as a TNC for a mobile app
+
+Go to https://richonguzman.github.io/lora-tracker-web-flasher/installer.html 
+
+Select the following:
+
+**Board:** `Heltec Wireless Tracker` (Match your board type)
+
+**Firmware Version:** `V2.4.3.2 (22 April 2026)` (Use the latest version)
+
+**Type:** `First Flash or Factory reset (web_factory.bin)`
+
+
+<img src="assets/tracker_web_flasher1.png" alt="" width="700" data-align="left"/>
+
+Click on **Flash Firmware**
+
+Select the appropriate *Serial Port* and click **Connect**
+
+Select `heltec_wireless_tracker factory.json`
+
+<img src="assets/tracker_web_flasher2.png" alt="" width="400" data-align="left"/>
+
+## Configure the Tracker
+
+Once the flashing is complete the Tracker should go into WiFi AP mode and start it's Web Configuration Server
+
+On yor computer open the WiFi settings and connect to the Tracker
+
+**SSID:** `LoRaTracker-AP`
+**Passphrase:** `1234567890`
+
+Open the Configration web page at [http://192.168.4.1](http://192.168.4.1)
+
+
+
+
+
+
+
+
+
+
