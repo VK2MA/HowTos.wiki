@@ -29,7 +29,7 @@ Here are two examples
 
 We are using the APRS LoRa software from CA2RXU
 
-The Heltec Wireless Trackere is the preferred device for a tracker unless you just want to use the tracker as a TNC for a mobile app
+The Heltec Wireless Tracker is the preferred device for a tracker unless you just want to use the tracker as a TNC for a mobile app
 
 Go to https://richonguzman.github.io/lora-tracker-web-flasher/installer.html 
 
@@ -61,7 +61,7 @@ On yor computer open the WiFi settings and connect to the Tracker
 **SSID:** `LoRaTracker-AP`
 **Passphrase:** `1234567890`
 
-Open the Configration web page at [http://192.168.4.1](http://192.168.4.1)
+Open the Configuration web page at [http://192.168.4.1](http://192.168.4.1)
 
 **Optional** Download [this configuration backup file](https://github.com/VK2MA/HowTos/blob/main/TrackerConfigurationBackup.json) and restore it to the device and just change the Callsign settings
 
@@ -69,7 +69,11 @@ Apply the following minimum settings:
 
 **Beacons -> 1) -> Callsign:** `VK2xxx-7` (Use your Callsign)
 
+<img src="assets/tracker_config_1.png" alt="" width="700" data-align="left"/>
+
 **Station Config Path:** `WIDE1-1,WIDE2-1`
+
+<img src="assets/tracker_config_2.png" alt="" width="700" data-align="left"/>
 
 **LoRa -> 1) -> Frequency:** `433775000`
 
@@ -79,16 +83,72 @@ Apply the following minimum settings:
 
 **LoRa -> 1) -> BW:** `125000`
 
-Click **Save** and the Tracker will reboot into operational mode
-
-<img src="assets/tracker_config_1.png" alt="" width="700" data-align="left"/>
-
-<img src="assets/tracker_config_2.png" alt="" width="700" data-align="left"/>
-
 <img src="assets/tracker_config_3.png" alt="" width="700" data-align="left"/>
 
+Click **Save** and the Tracker will reboot into operational mode
+
+## Set up LoRa APRS iGate
+
+## Flash the Software
+
+We are using the APRS LoRa software from CA2RXU
+
+The Heltec Wireless Stick Lite is the preferred device for an iGate as the GPS receiver and display are not needed.
+
+Go to https://richonguzman.github.io/lora-igate-web-flasher/installer.html 
+
+Select the following:
+
+**Board (Environment):** `Heltec Wireless Stick Lite V3/3.2` (Match your board type)
+
+**Firmware Version:** `V3.2.4 (21 April 2026)` (Use the latest version)
+
+**Type:** `First Flash or Factory reset (web_factory.bin)`
+
+<img src="assets/igate_web_flasher1.png" alt="" width="700" data-align="left"/>
+
+Select the appropriate *Serial Port* and click **Connect**
+
+Select `heltec_wireless_stick_lite_v3 factory.json`
+
+<img src="assets/igate_web_flasher2.png" alt="" width="400" data-align="left"/>
+
+Once the flashing is complete the iGate should go into WiFi AP mode and start it's Web Configuration Server
+
+On yor computer open the WiFi settings and connect to the iGate
+
+**SSID:** `NOCALL-10 AP`
+**Passphrase:** `1234567890`
+
+Open the Configuration web page at [http://192.168.4.1](http://192.168.4.1)
+
+Apply the following minimum settings:
+
+**Station -> Callsign SSID:** `VK2xxx-10` (Use your Callsign)
+
+**Station -> Beacon Path:** `WIDE2-1`
+
+**Station -> Latitude:** `-33.66000` (Use your Latitude)
+
+**Station -> Longditude:** `151.12000` (Use your Longditude)
+
+**WiFi Access SSID:-> :** (Use your home WiFi SSID)
+
+**WiFi Access SSID:-> :** (Use your home WiFi Passphrase)
 
 
 
+**APSR-IS -> Enable APRS-IS connection:** `Activate Enable`
+
+**APSR-IS -> Gate APRS-IS Messages to RF:** `Activate Enable`
+
+**APSR-IS -> Passcode:** Based on your callsign, generate it at https://lora-aprs.live/aprs-passcode.html
 
 
+<img src="assets/igate_config_2.png" alt="" width="800" data-align="left"/>
+
+**LoRa parameters as per the screenshot below**
+
+<img src="assets/igate_config_3.png" alt="" width="800" data-align="left"/>
+
+Click **Save** and the iGate will reboot into operational mode and should connect to APRS-IS over your WiFi
