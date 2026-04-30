@@ -65,9 +65,13 @@ Open the Configration web page at [http://192.168.4.1](http://192.168.4.1)
 
 
 
+<img src="assets/tracker_config_1.png" alt="" width="700" data-align="left"/>
 
+<img src="assets/tracker_config_2.png" alt="" width="700" data-align="left"/>
 
+<img src="assets/tracker_config_3.png" alt="" width="700" data-align="left"/>
 
+Click **Save** and the Tracker will reboot into operational mode
 
 
 
