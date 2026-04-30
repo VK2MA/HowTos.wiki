@@ -1,4 +1,13 @@
 # Getting Started with APRS over LoRa
+
+If you want to participate in the APRS network and live in the greater Hornsby area you might want to get started using APRS over LoRa. It has the advantage of being relatively affordable and simple to set up.
+
+At a minimum you probably want to get a LoRa Tracker so you can send position beacons into the network.
+
+If your area is not well covered by existing iGates you might want also set up an iGate to extend the coverage.
+
+If you haven't done anything with APRS and want to get anidea of what is about you can simply use yor web browser to visit on of the common APRS web sites.
+
 ## Visit APRS.FI
 
 To get an idea of the kind of information available via APRS just go the the [aprs.fi](https://aprs.fi) web site.
@@ -89,6 +98,8 @@ Click **Save** and the Tracker will reboot into operational mode
 
 ## Set up LoRa APRS iGate
 
+*This is optional, your tracker might be able to reach existing iGates*
+
 ## Flash the Software
 
 We are using the APRS LoRa software from CA2RXU
@@ -112,6 +123,9 @@ Select the appropriate *Serial Port* and click **Connect**
 Select `heltec_wireless_stick_lite_v3 factory.json`
 
 <img src="assets/igate_web_flasher2.png" alt="" width="400" data-align="left"/>
+
+
+## Configure the iGate
 
 Once the flashing is complete the iGate should go into WiFi AP mode and start it's Web Configuration Server
 
