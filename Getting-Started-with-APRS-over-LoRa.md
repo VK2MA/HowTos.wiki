@@ -63,7 +63,16 @@ On yor computer open the WiFi settings and connect to the Tracker
 
 Open the Configration web page at [http://192.168.4.1](http://192.168.4.1)
 
+**Optional** Download [this configuration backup file](https://github.com/VK2MA/HowTos/blob/main/TrackerConfigurationBackup.json) and restore it to the device and just change the Callsign settings
 
+Apply the following minimum settings:
+
+**Beacons -> 1) -> Callsign:** `VK2xxx-7` (Use your Callsign)
+**Station Config Path:** `WIDE1-1,WIDE2-1`
+**LoRa -> 1) -> Frequency:** `433775000`
+**LoRa -> 1) -> SF:** `12`
+**LoRa -> 1) -> CR4:** `5`
+**LoRa -> 1) -> BW:** `125000`
 
 <img src="assets/tracker_config_1.png" alt="" width="700" data-align="left"/>
 
