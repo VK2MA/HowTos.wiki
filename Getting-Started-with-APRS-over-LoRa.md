@@ -1,18 +1,20 @@
 # Getting Started with APRS over LoRa
 
-If you want to participate in the APRS network and live in the greater Hornsby area you might want to get started using APRS over LoRa. It has the advantage of being relatively affordable and simple to set up.
+If you want to participate in the APRS network and live in the greater Hornsby area, you might want to get started using APRS over LoRa. It has the advantage of being relatively affordable and simple to set up.
 
 At a minimum you probably want to get a LoRa Tracker so you can send position beacons into the network.
 
 If your area is not well covered by existing iGates you might want also set up an iGate to extend the coverage.
 
-If you haven't done anything with APRS and want to get anidea of what is about you can simply use yor web browser to visit on of the common APRS web sites.
+If you haven't done anything with APRS and want to get an idea of what is about you can simply use yor web browser to visit on of the common APRS web sites.
 
-## Visit APRS.FI
+Once you are set up you may want to dig further into APRS. You can find some useful references at [[APRS Resources]]
+
+## Visit aprs.fi
 
 To get an idea of the kind of information available via APRS just go the the [aprs.fi](https://aprs.fi) web site.
 
-If you search for VK2RNS-10 in the **Track Callsign** field atb the top right you can see our APRS LoRa iGate at the VK2RNS repeater site.
+If you search for VK2RNS-10 in the **Track Callsign** field at the top right you can see our APRS LoRa iGate at the VK2RNS repeater site.
 
 <img src="assets/aprsfi1.png" alt="" width="800" data-align="left"/>
 
@@ -38,9 +40,9 @@ Here are two examples
 
 We are using the APRS LoRa software from CA2RXU
 
-The Heltec Wireless Tracker is the preferred device for a tracker unless you just want to use the tracker as a TNC for a mobile app
+The Heltec Wireless Tracker is the preferred device for a tracker as it has a GPS receiver and a display.You could use a Wireless Stick Lite if you just want to use the tracker as a TNC for a mobile app
 
-Go to https://richonguzman.github.io/lora-tracker-web-flasher/installer.html 
+Go to https://richonguzman.github.io/lora-tracker-web-flasher/installer.html. It is best to use Chrome for this.
 
 Select the following:
 
@@ -49,7 +51,6 @@ Select the following:
 **Firmware Version:** `V2.4.3.2 (22 April 2026)` (Use the latest version)
 
 **Type:** `First Flash or Factory reset (web_factory.bin)`
-
 
 <img src="assets/tracker_web_flasher1.png" alt="" width="700" data-align="left"/>
 
@@ -72,7 +73,7 @@ On yor computer open the WiFi settings and connect to the Tracker
 
 Open the Configuration web page at [http://192.168.4.1](http://192.168.4.1)
 
-**Optional** Download [this configuration backup file](https://github.com/VK2MA/HowTos/blob/main/TrackerConfigurationBackup.json) and restore it to the device and just change the Callsign settings
+**Optional** *Download [this configuration backup file](https://github.com/VK2MA/HowTos/blob/main/TrackerConfigurationBackup.json) and restore it to the device and just change the Callsign settings*
 
 Apply the following minimum settings:
 
