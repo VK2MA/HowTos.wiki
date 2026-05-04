@@ -5,6 +5,7 @@
 - [aprs.fi](https://aprs.fi)
 - [APRS Track Direct](https://aprs-map.info/?center=-33.6898,151.1007&zoom=14)
 - [LoRa APRS iGate Logs & Analysis](https://lora-aprs.live/)
+- https://github.com/VK2MA/HowTos.git
 
 ## Desktop Apps
 
