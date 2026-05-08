@@ -14,9 +14,9 @@ Once you are set up you may want to dig further into APRS. You can find some use
 
 To get an idea of the kind of information available via APRS just go the the [aprs.fi](https://aprs.fi) web site.
 
-If you search for VK2RNS-10 in the **Track Callsign** field at the top right you can see our APRS LoRa iGate at the VK2RNS repeater site.
+If you search for VK2RNS-10 in the **Track Callsign** field at the top right you can see our APRS LoRa iGate at the VK2RNS repeater site. You can also look at VK2RNS and see telemetry for the site.
 
-<img src="assets/aprsfi1.png" alt="" width="800" data-align="left"/>
+![aprs.fi](assets/aprsfi1.png)
 
 ## Buy Hardware
 
@@ -28,11 +28,12 @@ Here are two examples
 
 [Heltec Wireless Tracker on Aliexpress](https://www.aliexpress.com/item/1005005681504175.html?gps-id=pcFullPieceDiscount&scm=1007.24625.271276.0&scm_id=1007.24625.271276.0&scm-url=1007.24625.271276.0&pvid=7590b876-745c-48d0-9c8a-936fc157a6a9&_t=gps-id%3ApcFullPieceDiscount%2Cscm-url%3A1007.24625.271276.0%2Cpvid%3A7590b876-745c-48d0-9c8a-936fc157a6a9%2Ctpp_buckets%3A668%232846%238108%231977&pdp_ext_f=%7B%22order%22%3A%221202%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2214625%22%2C%22fromPage%22%3A%22recommend%22%7D&pdp_npi=6%40dis%21AUD%2150.13%2135.59%21%21%2135.41%2125.14%21%402103110517774387348766701e5ea4%2112000049102156992%21rec%21AU%216226148088%21XZ%211%210%21n_tag%3A-29919%3Bd%3Adb03186a%3Bm03_new_user%3A-29895&spm=a2g0o.store_pc_home.fullPieceDiscountPromo_2014046725751.1005005681504175) (Buy the 433 MHz Glue variant)
 
-<img src="assets/WT433.png" alt="" width="500" data-align="left"/>
+![Heltec Wireless Tracker](assets/WT433.png)
 
 [Heltec Wireless Stick Lite on Aliexpress](https://www.aliexpress.com/item/1005005443311259.html?gps-id=pcFullPieceDiscount&scm=1007.24625.271276.0&scm_id=1007.24625.271276.0&scm-url=1007.24625.271276.0&pvid=9d872304-e153-4c28-9ddc-2639443f41bc&_t=gps-id%3ApcFullPieceDiscount%2Cscm-url%3A1007.24625.271276.0%2Cpvid%3A9d872304-e153-4c28-9ddc-2639443f41bc%2Ctpp_buckets%3A668%232846%238108%231977&pdp_ext_f=%7B%22order%22%3A%22315%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2214625%22%2C%22fromPage%22%3A%22recommend%22%7D&pdp_npi=6%40dis%21AUD%2135.20%2124.99%21%21%2124.86%2117.65%21%402103110517774388498458892e5ea4%2112000044838334612%21rec%21AU%216226148088%21XZ%211%210%21n_tag%3A-29919%3Bd%3Adb03186a%3Bm03_new_user%3A-29895&spm=a2g0o.store_pc_home.fullPieceDiscountPromo_2014046725751.1005005443311259) (Buy the 433 MHz Glue variant)
 
-<img src="assets/WSL433.png" alt="" width="500" data-align="left"/>
+![Heltec Wireless Stick Lite](assets/WSL433.png)
+
 
 ## Set up LoRa APRS Tracker
 
@@ -52,7 +53,7 @@ Select the following:
 
 **Type:** `First Flash or Factory reset (web_factory.bin)`
 
-<img src="assets/tracker_web_flasher1.png" alt="" width="700" data-align="left"/>
+![Tracker Web Flasher](assets/tracker_web_flasher1.png)
 
 Click on **Flash Firmware**
 
@@ -60,7 +61,7 @@ Select the appropriate *Serial Port* and click **Connect**
 
 Select `heltec_wireless_tracker factory.json`
 
-<img src="assets/tracker_web_flasher2.png" alt="" width="400" data-align="left"/>
+![](assets/tracker_web_flasher2.png)
 
 ## Configure the Tracker
 
@@ -79,11 +80,11 @@ Apply the following minimum settings:
 
 **Beacons -> 1) -> Callsign:** `VK2xxx-7` (Use your Callsign)
 
-<img src="assets/tracker_config_1.png" alt="" width="700" data-align="left"/>
+![](assets/tracker_config_1.png)
 
 **Station Config Path:** `WIDE1-1,WIDE2-1`
 
-<img src="assets/tracker_config_2.png" alt="" width="700" data-align="left"/>
+![](assets/tracker_config_2.png)
 
 **LoRa -> 1) -> Frequency:** `433775000`
 
@@ -93,7 +94,7 @@ Apply the following minimum settings:
 
 **LoRa -> 1) -> BW:** `125000`
 
-<img src="assets/tracker_config_3.png" alt="" width="700" data-align="left"/>
+![](assets/tracker_config_3.png)
 
 Click **Save** and the Tracker will reboot into operational mode
 
@@ -117,13 +118,13 @@ Select the following:
 
 **Type:** `First Flash or Factory reset (web_factory.bin)`
 
-<img src="assets/igate_web_flasher1.png" alt="" width="700" data-align="left"/>
+![iGate Web Flasher](assets/igate_web_flasher1.png)
 
 Select the appropriate *Serial Port* and click **Connect**
 
 Select `heltec_wireless_stick_lite_v3 factory.json`
 
-<img src="assets/igate_web_flasher2.png" alt="" width="400" data-align="left"/>
+![iGate Web Flasher](assets/igate_web_flasher2.png)
 
 
 ## Configure the iGate
@@ -159,11 +160,10 @@ Apply the following minimum settings:
 
 **APSR-IS -> Passcode:** Based on your callsign, generate it at https://lora-aprs.live/aprs-passcode.html
 
-
-<img src="assets/igate_config_2.png" alt="" width="800" data-align="left"/>
+![iGate Config](assets/igate_config_2.png)
 
 **LoRa parameters as per the screenshot below**
 
-<img src="assets/igate_config_3.png" alt="" width="800" data-align="left"/>
+![iGate Config](assets/igate_config_3.png)
 
 Click **Save** and the iGate will reboot into operational mode and should connect to APRS-IS over your WiFi
