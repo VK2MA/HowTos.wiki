@@ -61,7 +61,7 @@ Select the appropriate *Serial Port* and click **Connect**
 
 Select `heltec_wireless_tracker factory.json`
 
-![Tracker Web Flasher](assets/tracker_web_flasher2.png)
+<img src="assets/tracker_web_flasher2.png" alt="" width="400" data-align="left"/>
 
 ## Configure the Tracker
 
@@ -80,11 +80,11 @@ Apply the following minimum settings:
 
 **Beacons -> 1) -> Callsign:** `VK2xxx-7` (Use your Callsign)
 
-![Tracker Config](assets/tracker_config_1.png)
+<img src="assets/tracker_config_1.png" alt="" width="700" data-align="left"/>
 
 **Station Config Path:** `WIDE1-1,WIDE2-1`
 
-![Tracker Config](assets/tracker_config_2.png)
+<img src="assets/tracker_config_2.png" alt="" width="700" data-align="left"/>
 
 **LoRa -> 1) -> Frequency:** `433775000`
 
@@ -94,7 +94,7 @@ Apply the following minimum settings:
 
 **LoRa -> 1) -> BW:** `125000`
 
-![Tracker Config](assets/tracker_config_3.png)
+<img src="assets/tracker_config_3.png" alt="" width="700" data-align="left"/>
 
 Click **Save** and the Tracker will reboot into operational mode
 
