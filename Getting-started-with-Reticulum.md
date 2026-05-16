@@ -1,9 +1,9 @@
 # Getting Started with Reticulum
 ## Installing and Configuring an LXMF (Messaging) client
 
-In this example we will be installing the [Reticulum Meshchat](https://github.com/liamcottle/reticulum-meshchat) app that is available for Mac, Linux and Windows.
+In this example we will be installing the [Reticulum MeshChatX](https://meshchatx.com) app that is available for Mac, Linux and Windows.
 
-Go to [https://github.com/liamcottle/reticulum-meshchat/releases](https://github.com/liamcottle/reticulum-meshchat/releases) then download and install the most recent version of the app for your operating system.
+Go to [Reticulum MeshChatX](https://meshchatx.com) then download and install the most recent version of the app for your operating system.
 
 Run the program and go to the **Interfaces** section.
 
@@ -11,7 +11,7 @@ Click on **+ Add Interface** and configure it as follows:
 
 **Name:** `HADARC Hub`
 
-**Type:** `TCP Client Interface`
+**Type:** `TCP Client`
 
 **Target Host:** `hub.hadarc.org.au`
 
@@ -19,11 +19,11 @@ Click on **+ Add Interface** and configure it as follows:
 
 Click on **Add interface**
 
-<img src="assets/Interface_add_HADARC.png" alt="" width="700" data-align="left"/>
+![Add TCP Interface](image-1.png)
 
 Click on **Restart Now**
 
-<img src="assets/Interface_add_restart.png" alt="" width="800" data-align="left"/>
+![alt text](image-2.png)
 
 ## Start Messaging
 
@@ -33,7 +33,7 @@ Click on **Compose**
 
 Enter the address of the **HADARC LXMF Group** which is `0f24f850aa7cf536a557fac3621bd06e`
 
-Type `Join` in the **Send a Message** box and click **Send**
+Type `/join` in the **Send a Message** box and click **Send**
 
 You will get a notification you have joined the messaging group.
 
